@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans bg-white text-neutral-900">
+
+  <header class="bg-black text-white relative">
+    <input type="checkbox" id="menu-toggle" class="peer sr-only" aria-label="Toggle navigation menu">
+    <div class="w-[92%] max-w-[1728px] mx-auto h-16 md:h-[72px] lg:h-[82px] flex items-center justify-between">
+      <a href="#home" class="text-lg md:text-xl font-bold tracking-tight">Web</a>
+
+      <nav aria-label="Main navigation" class="hidden md:flex items-center gap-7 lg:gap-10 text-[15px]">
+        <a href="#home" class="hover:text-clinic-teal transition-colors">Home</a>
+        <a href="#about" class="hover:text-clinic-teal transition-colors">About</a>
+        <a href="#services" class="hover:text-clinic-teal transition-colors">Services</a>
+        <a href="#" class="hover:text-clinic-teal transition-colors">Pricing</a>
+        <a href="#contact" class="hover:text-clinic-teal transition-colors">Contact</a>
+      </nav>
+
+      <label for="menu-toggle" class="md:hidden p-2 -mr-2 cursor-pointer" aria-hidden="true">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+    </div>
+
+    <nav aria-label="Mobile navigation" class="hidden peer-checked:flex md:hidden flex-col gap-1 w-[92%] mx-auto pb-4 pt-2 border-t border-white/15 text-sm">
+      <a href="#home" class="py-1.5 hover:text-clinic-teal transition-colors">Home</a>
+      <a href="#about" class="py-1.5 hover:text-clinic-teal transition-colors">About</a>
+      <a href="#services" class="py-1.5 hover:text-clinic-teal transition-colors">Services</a>
+      <a href="#" class="py-1.5 hover:text-clinic-teal transition-colors">Pricing</a>
+      <a href="#contact" class="py-1.5 hover:text-clinic-teal transition-colors">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="relative min-h-[380px] sm:min-h-[460px] md:h-[47vw] md:max-h-[900px] overflow-hidden">
+      <img
+        src="images/hero-bg.jpg"
+        alt="Doctor holding a red stethoscope"
+        width="3292"
+        height="2195"
+        decoding="async"
+        class="absolute inset-0 w-full h-full object-cover object-[76%_center] md:object-right"
+      >
+      <div class="relative z-10 w-[90%] max-w-[1728px] mx-auto h-full flex items-center py-10 md:py-14 lg:pt-16 lg:pb-12">
+        <div class="bg-hero-box/90 md:bg-hero-box/80 rounded-xl pl-7 pr-9 py-8 sm:pl-10 sm:pr-14 sm:py-10 md:pl-10 md:pr-14 md:py-10 lg:pl-12 lg:pr-20 lg:py-12 xl:pl-14 xl:pr-24 xl:py-14 2xl:pl-16 2xl:pr-32 2xl:py-16 w-fit md:ml-[2%] lg:ml-[3%] xl:ml-[4%]">
+          <h1 class="text-white text-[28px] sm:text-4xl md:text-[32px] lg:text-[40px] xl:text-[46px] 2xl:text-[54px] font-medium leading-[1.35]">
+            Always Laugh<br>
+            When you can,<br>
+            it is free<br>
+            medicine
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-white py-14 md:py-20 lg:py-24">
+      <div class="w-[90%] max-w-[1520px] mx-auto">
+        <div class="text-center mb-10 md:mb-14 lg:mb-16">
+          <h2 class="text-clinic-teal text-2xl sm:text-3xl lg:text-[34px] font-normal">School Clinic</h2>
+          <span class="block w-36 sm:w-44 lg:w-52 h-[3px] bg-clinic-accent mx-auto mt-3"></span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-12 lg:gap-20">
+          <img
+            src="images/clinic.png"
+            alt="Doctor and student having temperature checked"
+            width="992"
+            height="551"
+            loading="lazy"
+            decoding="async"
+            class="w-full max-w-[640px] mx-auto md:mx-0"
+          >
+          <div>
+            <h3 class="text-clinic-teal text-xl sm:text-2xl font-medium mb-4">
+              The School Clinic Services
+            </h3>
+            <p class="text-neutral-800 text-sm sm:text-base lg:text-[17px] leading-relaxed max-w-[540px]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus iusto nam adipisci doloremque pariatur blanditiis libero molestiae necessitatibus. Sint dolorum eum numquam doloribus, accusamus excepturi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services-slant relative overflow-hidden py-24 sm:py-28 md:py-36 lg:py-44">
+      <img
+        src="images/services-bg.png"
+        alt=""
+        aria-hidden="true"
+        width="2434"
+        height="1176"
+        loading="lazy"
+        decoding="async"
+        class="absolute inset-0 w-full h-full object-cover object-[65%_18%] md:object-[50%_18%] scale-125 blur-[2px] lg:blur-none pointer-events-none select-none"
+      >
+      <div class="absolute inset-0 bg-clinic-band/72"></div>
+
+      <div class="relative z-10 w-[90%] max-w-[1728px] mx-auto">
+        <h2 class="text-white text-center text-2xl sm:text-3xl lg:text-[32px] font-medium mb-10 md:mb-12 lg:mb-14">
+          Don't Hesitate To Be In Touch
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5 xl:gap-7 2xl:gap-9">
+          <article class="bg-white rounded-xl p-6 sm:p-7 lg:p-5 xl:p-6 2xl:p-7 flex flex-col">
+            <img src="images/first-aids.png" alt="Health specialist holding a clipboard" width="460" height="246" loading="lazy" decoding="async" class="w-full h-auto">
+            <h3 class="text-clinic-teal text-lg sm:text-xl lg:text-[17px] xl:text-lg 2xl:text-xl font-medium mt-5 mb-2.5 whitespace-nowrap">Health Education</h3>
+            <p class="text-center text-neutral-800 text-sm sm:text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus recusandae at facere? Sunt iste dicta eum veritatis eos officia recusandae!
+            </p>
+          </article>
+
+          <article class="bg-white rounded-xl p-6 sm:p-7 lg:p-5 xl:p-6 2xl:p-7 flex flex-col">
+            <img src="images/health-education.png" alt="Dentist holding a tooth model" width="460" height="246" loading="lazy" decoding="async" class="w-full h-auto">
+            <h3 class="text-clinic-teal text-lg sm:text-xl lg:text-[17px] xl:text-lg 2xl:text-xl font-medium mt-5 mb-2.5 whitespace-nowrap">Dental Safety</h3>
+            <p class="text-center text-neutral-800 text-sm sm:text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus recusandae at facere? Sunt iste dicta eum veritatis eos officia recusandae!
+            </p>
+          </article>
+
+          <article class="bg-white rounded-xl p-6 sm:p-7 lg:p-5 xl:p-6 2xl:p-7 flex flex-col">
+            <img src="images/dental-safety.png" alt="First aid kit with medicine and bandages" width="460" height="246" loading="lazy" decoding="async" class="w-full h-auto">
+            <h3 class="text-clinic-teal text-lg sm:text-xl lg:text-[17px] xl:text-lg 2xl:text-xl font-medium mt-5 mb-2.5 whitespace-nowrap">First Aids</h3>
+            <p class="text-center text-neutral-800 text-sm sm:text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus recusandae at facere? Sunt iste dicta eum veritatis eos officia recusandae!
+            </p>
+          </article>
+
+          <article class="bg-white rounded-xl p-6 sm:p-7 lg:p-5 xl:p-6 2xl:p-7 flex flex-col">
+            <img src="images/student-insurance.png" alt="Plush elephant with heart and stethoscope" width="460" height="246" loading="lazy" decoding="async" class="w-full h-auto">
+            <h3 class="text-clinic-teal text-lg sm:text-xl lg:text-[17px] xl:text-lg 2xl:text-xl font-medium mt-5 mb-2.5 whitespace-nowrap">Student Insurance</h3>
+            <p class="text-center text-neutral-800 text-sm sm:text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus recusandae at facere? Sunt iste dicta eum veritatis eos officia recusandae!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-10 md:py-14 lg:py-16">
+      <div class="w-[90%] max-w-[1728px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex items-center gap-4">
+          <div class="doctor-avatar" aria-hidden="true"></div>
+          <div class="leading-tight">
+            <h3 class="text-clinic-teal text-xl lg:text-lg xl:text-2xl font-bold whitespace-nowrap">DR: Ali Omar</h3>
+            <p class="text-[#666666] text-lg lg:text-base xl:text-xl font-light tracking-wide mt-0.5">DENTIST</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="doctor-avatar" aria-hidden="true"></div>
+          <div class="leading-tight">
+            <h3 class="text-clinic-teal text-xl lg:text-lg xl:text-2xl font-bold whitespace-nowrap">DR: Ali Omar</h3>
+            <p class="text-[#666666] text-lg lg:text-base xl:text-xl font-light tracking-wide mt-0.5">DENTIST</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="doctor-avatar" aria-hidden="true"></div>
+          <div class="leading-tight">
+            <h3 class="text-clinic-teal text-xl lg:text-lg xl:text-2xl font-bold whitespace-nowrap">DR: Ali Omar</h3>
+            <p class="text-[#666666] text-lg lg:text-base xl:text-xl font-light tracking-wide mt-0.5">DENTIST</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="doctor-avatar" aria-hidden="true"></div>
+          <div class="leading-tight">
+            <h3 class="text-clinic-teal text-xl lg:text-lg xl:text-2xl font-bold whitespace-nowrap">DR: Ali Omar</h3>
+            <p class="text-[#666666] text-lg lg:text-base xl:text-xl font-light tracking-wide mt-0.5">DENTIST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-clinic-green text-white rounded-t-[clamp(3rem,11.5vw,13.75rem)] px-6 sm:px-10 md:px-16 pt-16 sm:pt-20 md:pt-24 pb-16 sm:pb-20 md:pb-24">
+    <div class="w-[92%] max-w-[1520px] mx-auto grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-12 lg:gap-16 items-start">
+      <div class="text-center max-w-[520px] mx-auto lg:self-center">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-4">Madrasty</h2>
+        <p class="text-white/95 text-sm sm:text-base leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium iure debitis, ducimus unde quas accusamus.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-10">
+        <div>
+          <h3 class="text-clinic-coral text-base sm:text-lg font-medium mb-4">Student</h3>
+          <ul class="space-y-3 text-sm sm:text-[15px]">
+            <li><a href="#" class="hover:underline">Result</a></li>
+            <li><a href="#" class="hover:underline">Exams</a></li>
+            <li><a href="#" class="hover:underline">Quizzes</a></li>
+            <li><a href="#" class="hover:underline">Courses</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-clinic-coral text-base sm:text-lg font-medium mb-4">News</h3>
+          <ul class="space-y-3 text-sm sm:text-[15px]">
+            <li><a href="#" class="hover:underline">Uniform</a></li>
+            <li><a href="#" class="hover:underline">Champion</a></li>
+            <li><a href="#" class="hover:underline">Tables</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-clinic-coral text-base sm:text-lg font-medium mb-4">Contact</h3>
+          <ul class="space-y-3 text-sm sm:text-[15px]">
+            <li><a href="tel:203543535" class="hover:underline">203543535</a></li>
+            <li><a href="mailto:Or32@Yahoo.com" class="hover:underline">Or32@Yahoo.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
